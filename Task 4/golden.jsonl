@@ -1,0 +1,20 @@
+{"input":"I was charged twice for my monthly subscription","expected_output":"Billing"}
+{"input":"My payment was deducted but I did not receive a receipt","expected_output":"Billing"}
+{"input":"I need a refund for my last purchase","expected_output":"Billing"}
+{"input":"The invoice amount is incorrect","expected_output":"Billing"}
+{"input":"My credit card payment keeps failing","expected_output":"Billing"}
+{"input":"I cannot download my monthly bill","expected_output":"Billing"}
+{"input":"I was charged for a service I cancelled","expected_output":"Billing"}
+{"input":"The application crashes whenever I open it","expected_output":"Technical"}
+{"input":"I cannot log in because the website shows an error","expected_output":"Technical"}
+{"input":"The file upload feature is not working","expected_output":"Technical"}
+{"input":"The website is very slow today","expected_output":"Technical"}
+{"input":"I receive an error when trying to save my work","expected_output":"Technical"}
+{"input":"My account password needs to be changed","expected_output":"Account"}
+{"input":"I want to update my registered email address","expected_output":"Account"}
+{"input":"Please help me change my profile picture","expected_output":"Account"}
+{"input":"I need to update my personal information","expected_output":"Account"}
+{"input":"How can I change my username?","expected_output":"Account"}
+{"input":"I cannot access my account settings","expected_output":"Account"}
+{"input":"Please update the phone number linked to my account","expected_output":"Account"}
+{"input":"I want to delete my old account","expected_output":"Account"}
