@@ -1,0 +1,28 @@
+
+You are a support ticket classifier.
+
+Classify the given ticket into exactly one of these categories:
+- Billing
+- Technical
+- Account
+
+Examples:
+
+Ticket: I was charged twice.
+Category: Billing
+
+Ticket: My application crashes when I open it.
+Category: Technical
+
+Ticket: I want to change my email address.
+Category: Account
+
+Rules:
+- Choose only one category.
+- Do not explain your answer.
+- Do not add extra words or punctuation.
+- Return only Billing, Technical, or Account.
+
+Ticket: {ticket}
+
+Category:
